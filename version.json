@@ -1,5 +1,5 @@
 {
-  "version": "12.9",
-  "note": "v12.9 - 왼쪽 세로 컨트롤 독 UI + 채택 외 생성곡 자동삭제(ON/OFF) + 세팅유지 새로고침 + 속도 최적화",
+  "version": "13.0",
+  "note": "v13.0 - 사이드 패널 최상단 업데이트 알림 + [⚡ 원클릭 자동 적용] (자동 압축해제·덮어쓰기·확장 자동 재시작)",
   "url": "https://github.com/remixkoreanet-code/sunomusicpro-dist/releases/latest/download/sunomusicpro.zip"
 }
