@@ -1,5 +1,5 @@
 {
-  "version": "13.0",
-  "note": "v13.0 - 사이드 패널 최상단 업데이트 알림 + [⚡ 원클릭 자동 적용] (자동 압축해제·덮어쓰기·확장 자동 재시작)",
-  "url": "https://github.com/remixkoreanet-code/sunomusicpro-dist/releases/latest/download/sunomusicpro.zip"
+  "version": "13.1",
+  "note": "v13.1 - [⚡ 바로 자동 적용] HTTP 404 해결 + [📂 미작업 업로드 대기함] 스튜디오 합본 인식 및 원클릭 커버 오픈 정상화",
+  "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
