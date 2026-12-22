@@ -1,5 +1,5 @@
 {
-  "version": "13.1",
-  "note": "v13.1 - [⚡ 바로 자동 적용] HTTP 404 해결 + [📂 미작업 업로드 대기함] 스튜디오 합본 인식 및 원클릭 커버 오픈 정상화",
+  "version": "13.2",
+  "note": "v13.2 - 가사 구간 태그 정밀 분석 + [리믹스/커버] 가사 자동입력 완성 + 프롬프트 생성기 보컬톤·트롯꺾기·깔끔UI 정리",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
