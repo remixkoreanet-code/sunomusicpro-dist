@@ -1,5 +1,5 @@
 {
-  "version": "13.7",
-  "note": "v13.7 - WAV 저장 확인 후 탈락곡 안전 정리 + 3단계 진행 현황판 + 독 [다음 대기곡] + 풀 레시피 저장·공유 + 25/50/80% 구간 점프 단축키",
+  "version": "13.8",
+  "note": "v13.8 - [세팅유지 새로고침] /song 멈춤 수정 + [⭐ 채택] 탈락곡 미삭제 해결 + [리믹스] 버튼 전용 가사 자동입력([커버] 제외)",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
