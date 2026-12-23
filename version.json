@@ -1,5 +1,5 @@
 {
-  "version": "13.3",
-  "note": "v13.3 - 모든 가사(1차·2차 GPT 포함) 맨 앞 [Intro] · 맨 뒤 [Outro] 항상 자동 부착",
+  "version": "13.4",
+  "note": "v13.4 - 다중 업로드 곡별 BPM·가사 사전 캐싱 + 리믹스 무반응/28줄 잘림/업데이트 롤백 등 안정성 4종 수정",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
