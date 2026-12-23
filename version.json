@@ -1,5 +1,5 @@
 {
-  "version": "13.5",
-  "note": "v13.5 - 원곡 다른 동명 생성곡 삭제 차단 + 다중 탭 동시 채택 기록 직렬 병합 보호 + 타 Studio 탭 WAV 오연결 차단",
+  "version": "13.7",
+  "note": "v13.7 - WAV 저장 확인 후 탈락곡 안전 정리 + 3단계 진행 현황판 + 독 [다음 대기곡] + 풀 레시피 저장·공유 + 25/50/80% 구간 점프 단축키",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
