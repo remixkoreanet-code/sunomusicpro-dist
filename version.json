@@ -1,5 +1,5 @@
 {
-  "version": "13.8",
-  "note": "v13.8 - [세팅유지 새로고침] /song 멈춤 수정 + [⭐ 채택] 탈락곡 미삭제 해결 + [리믹스] 버튼 전용 가사 자동입력([커버] 제외)",
+  "version": "14.0",
+  "note": "v14.0 - [미작업 업로드 대기함] 업로드 시 자동 등록 · 채택/WAV/MP3 다운로드 시 자동 완료 삭제 방식으로 심플화 + 제자리 세팅유지 새로고침",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
