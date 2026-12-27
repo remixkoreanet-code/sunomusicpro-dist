@@ -1,5 +1,5 @@
 {
-  "version": "14.4",
-  "note": "v14.4 - 앨범 대괄호([03'女人 CD1], ['26 ... (Single)] 중첩괄호)·스템 괄호·붙은 하이픈 완벽 정제 + MP3 내장 ID3 태그(EUC-KR/UTF-8) 보조 인식 추가",
+  "version": "14.5",
+  "note": "v14.5 - 오디오 업로드 시 긴 파일명·BPM 바로 인해 사이드패널 화면이 오른쪽으로 늘어나 잘리던 레이아웃 수정 + 콜라보 가수(&) 파일명 정리 보강",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
