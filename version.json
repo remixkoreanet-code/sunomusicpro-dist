@@ -1,5 +1,5 @@
 {
-  "version": "14.3",
-  "note": "v14.3 - 모든 다운로드([채택]·[스튜디오 WAV]·[WAV 다운]·[MP3 다운]) 저장 위치를 다운로드\\SunoMusicPro 폴더 한 곳으로 완전 통일 + 스튜디오 WAV 30초 절전 풀림 방지",
+  "version": "14.4",
+  "note": "v14.4 - 앨범 대괄호([03'女人 CD1], ['26 ... (Single)] 중첩괄호)·스템 괄호·붙은 하이픈 완벽 정제 + MP3 내장 ID3 태그(EUC-KR/UTF-8) 보조 인식 추가",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
