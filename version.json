@@ -1,5 +1,5 @@
 {
-  "version": "14.5",
-  "note": "v14.5 - 오디오 업로드 시 긴 파일명·BPM 바로 인해 사이드패널 화면이 오른쪽으로 늘어나 잘리던 레이아웃 수정 + 콜라보 가수(&) 파일명 정리 보강",
+  "version": "14.6",
+  "note": "v14.6 - [미작업 업로드 대기함] 채택·다운로드 완료 시 자동 삭제 누락 버그 5종 완벽 수정 + [작업] 커버 열기 정밀 보강 + 기존 채택 완료곡 자동 정리",
   "url": "https://raw.githubusercontent.com/remixkoreanet-code/sunomusicpro-dist/main/sunomusicpro.zip"
 }
